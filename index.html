@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden sweet · Januká en Israel</title>
+<meta name="description" content="Manda un detalle delicioso a tus familiares y amigos en Israel. Elige la caja, agrega Kids y pídela por WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cafe:#1c1b47; --cafe-2:#2d2b66; --moca:#b98a3c; --moca-h:#94691f; --arena:#dcc392; --beige:#f3e8d1; --beige-2:#eadbbb;
+    --crema:#fbf5e9; --blanco:#fff; --tinta:#23223f; --tinta-2:#5c5a75; --linea:#e8dcc2; --wa:#1fa855; --wa-h:#178a45;
+    --sombra:0 1px 2px rgba(0,0,0,.04),0 18px 40px -20px rgba(28,27,71,.3);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--crema);color:var(--tinta);-webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
+  a{color:inherit}
+  h1,h2,h3,.logo{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.005em}
+  h1,h2,h3,b,output,.precio,.n,.nom{font-variant-numeric:lining-nums}
+  .script{font-family:"Pinyon Script",cursive;font-weight:400}
+  section{scroll-margin-top:66px;padding:80px 0}
+  .cont{max-width:1160px;margin:0 auto;padding:0 20px}
+  svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .aviso-demo{background:var(--cafe);color:#e7dcc3;font-size:13px;text-align:center;padding:8px 16px}
+  .aviso-demo a{color:#e2c27a;font-weight:600;text-decoration:none}
+  header{position:sticky;top:0;z-index:20;background:rgba(251,248,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+  .barra{display:flex;align-items:center;gap:24px;height:70px}
+  .logo{display:flex;align-items:center;gap:11px;text-decoration:none;font-size:25px;font-weight:600;line-height:1;color:var(--cafe);letter-spacing:.08em}
+  .logo img{width:46px;height:46px;border-radius:50%}
+  .logo small{display:block;font:600 10px/1.2 Inter,sans-serif;letter-spacing:.22em;color:var(--moca);margin-top:5px}
+  nav.menu{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:500}
+  nav.menu a{text-decoration:none;color:var(--tinta-2)} nav.menu a:hover{color:var(--moca)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;font:600 15px/1 Inter,sans-serif;text-decoration:none;border-radius:999px;padding:15px 24px;transition:.15s}
+  .btn-wa{background:var(--wa);color:#fff} .btn-wa:hover{background:var(--wa-h)}
+  .btn-moca{background:var(--cafe);color:#fff} .btn-moca:hover{background:var(--cafe-2)}
+  .btn-linea{color:var(--cafe);box-shadow:inset 0 0 0 1.5px var(--cafe)}
+  .barra .btn{padding:11px 16px;font-size:14px}
+  .hero{position:relative;overflow:hidden;background:#efe6d4}
+  .hero .foto{position:absolute;inset:0;background:url("hero.jpg") 75% center/cover no-repeat}
+  .hero .foto:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,248,241,.97) 0,rgba(251,248,241,.9) 38%,rgba(251,248,241,.1) 72%)}
+  .h-cont{position:relative;padding-top:80px;padding-bottom:92px}
+  .lema{font:500 13px/1.4 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--moca-h)}
+  .hero h1{font-size:clamp(44px,6.4vw,82px);line-height:.98;font-weight:600;margin:18px 0 16px;color:var(--cafe);max-width:640px}
+  .hero h1 .script{display:block;font-size:1.12em;color:var(--moca);line-height:1.05;margin-top:4px}
+  .hero p.sub{font-size:18px;color:var(--tinta-2);max-width:520px}
+  .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .sellos{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;font-size:14px;color:var(--tinta-2)}
+  .sellos span{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.72);border:1px solid var(--linea);border-radius:999px;padding:6px 12px}
+  .sellos b{color:var(--moca-h)}
+  .promo{background:var(--beige);border-bottom:1px solid var(--linea)}
+  .promo .cont{display:flex;align-items:center;justify-content:center;gap:12px 22px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px;text-align:center}
+  .promo .lb{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--moca-h);background:#fff;border-radius:999px;padding:6px 12px}
+  .promo b{font:600 24px/1.2 "Cormorant Garamond",serif;color:var(--cafe)}
+  .promo b em{font-style:normal;color:var(--moca-h)}
+  .promo a{font-weight:700;color:var(--cafe);text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+  .eti{font-size:13px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--moca)}
+  .titulo{max-width:700px;margin-bottom:34px}
+  .titulo h2{font-size:clamp(34px,4.2vw,52px);line-height:1.04;margin:10px 0 12px;font-weight:600;color:var(--cafe)}
+  .titulo h2 .script{font-size:1.1em;color:var(--moca)}
+  .titulo p{color:var(--tinta-2);font-size:17px}
+  .nota-ej{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--moca-h);background:var(--beige);border-radius:8px;padding:4px 10px}
+  .disenos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .d{background:var(--blanco);border:1px solid var(--linea);border-radius:22px;overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column}
+  .d .img{aspect-ratio:3/2;background:#efe3d4 center/cover no-repeat}
+  .d .txt{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .d h3{font-size:26px;font-weight:600;color:var(--cafe);line-height:1.1}
+  .d p{color:var(--tinta-2);font-size:15px}
+  .d .tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--moca-h);background:var(--beige);border-radius:999px;padding:3px 10px}
+  .d a{margin-top:auto;padding-top:12px;border-top:1px dashed var(--linea);font-weight:700;color:var(--moca-h);text-decoration:none;display:inline-flex;gap:6px;align-items:center;font-size:14px}
+  .incluye-s{background:var(--blanco);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
+  .inc{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .pide{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .opc.tres{grid-template-columns:repeat(3,1fr)}
+  .resumen{background:var(--crema);border:1px dashed var(--arena);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--tinta-2);white-space:pre-line;margin-bottom:14px}
+  .inc .it{background:var(--crema);border:1px solid var(--linea);border-radius:20px;padding:22px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .inc .ic{width:58px;height:58px;border-radius:50%;background:var(--beige);display:grid;place-items:center;color:var(--cafe)}
+  .inc .ic svg{width:26px;height:26px}
+  .inc b{font:600 21px/1.15 "Cormorant Garamond",serif;color:var(--cafe)}
+  .inc span{font-size:14px;color:var(--tinta-2)}
+  .extra{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;font-size:14px;color:var(--tinta-2)}
+  .extra span{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--linea);border-radius:999px;padding:6px 14px;background:var(--crema)}
+  .ejemplo-s{background:linear-gradient(180deg,#f2ead9,#fbf6ef)}
+  .ej-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .inv{background:#fffdf9;border:1px solid var(--linea);border-radius:28px;box-shadow:var(--sombra);overflow:hidden}
+  .inv .port{position:relative;padding:34px 26px 28px;text-align:center;background:radial-gradient(120% 90% at 50% 0,#fff 0,#f5eedf 80%)}
+  .inv .port:before,.inv .port:after{content:'';position:absolute;width:120px;height:120px;background:url("boda.jpg") center/cover;border-radius:50%;opacity:.18}
+  .inv .port:before{left:-40px;top:-40px} .inv .port:after{right:-40px;bottom:-40px}
+  .inv .nb{font:500 13px Inter,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--moca)}
+  .inv .nom{font:600 54px/1 "Cormorant Garamond",serif;color:var(--cafe);margin:12px 0 6px}
+  .inv .nom .script{font-size:.8em;color:var(--moca);padding:0 6px}
+  .inv .fecha{font:600 14px Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--tinta-2)}
+  .inv .frase{font:400 30px/1.15 "Pinyon Script",cursive;color:var(--moca-h);margin-top:12px}
+  .cuenta{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px}
+  .cuenta div{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:10px 4px}
+  .cuenta b{display:block;font:600 30px/1 "Cormorant Garamond",serif;color:var(--cafe)}
+  .cuenta small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2)}
+  .inv .det{padding:22px 24px 26px;display:grid;gap:16px}
+  .inv h4{font:600 13px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--moca);display:flex;gap:8px;align-items:center}
+  .itin{list-style:none;display:grid;gap:6px;margin-top:8px;font-size:15px}
+  .itin li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--linea);padding-bottom:6px}
+  .itin li b{color:var(--cafe)}
+  .inv .fila{display:flex;flex-wrap:wrap;gap:10px}
+  .inv .chip-b{display:inline-flex;gap:8px;align-items:center;background:var(--beige);color:var(--cafe);font-weight:600;font-size:14px;border-radius:999px;padding:10px 14px;text-decoration:none}
+  .inv .lugar{font-size:15px;color:var(--tinta-2);margin-top:6px}
+  .form{background:#fff;border:1px solid var(--linea);border-radius:26px;padding:24px;box-shadow:var(--sombra)}
+  .form h3{font-size:32px;font-weight:600;line-height:1.05;color:var(--cafe)}
+  .nota2{font-size:13px;color:var(--tinta-2);margin:4px 0 16px}
+  .sub-l{font-size:13px;font-weight:700;color:var(--tinta);margin-bottom:7px}
+  .opc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+  .opc button{all:unset;cursor:pointer;background:var(--crema);border:1.5px solid var(--linea);border-radius:12px;padding:12px 8px;font-size:14.5px;font-weight:700;text-align:center;color:var(--tinta);line-height:1.2}
+  .opc button[aria-pressed="true"]{border-color:var(--cafe);background:var(--cafe);color:#fff}
+  .cant{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .cant button{all:unset;cursor:pointer;width:46px;height:46px;border-radius:12px;background:var(--crema);border:1.5px solid var(--linea);display:grid;place-items:center;font:600 26px "Cormorant Garamond",serif;color:var(--cafe)}
+  .cant button:disabled{opacity:.35;cursor:default}
+  .cant output{min-width:130px;text-align:center;font:600 26px "Cormorant Garamond",serif;color:var(--cafe)}
+  .campos{display:grid;gap:10px;margin-bottom:14px}
+  .campos label{font-size:13px;font-weight:700;color:var(--tinta);display:grid;gap:6px}
+  input,textarea{font:15px Inter,sans-serif;padding:11px 12px;border-radius:11px;border:1.5px solid var(--linea);background:var(--crema);color:var(--tinta);width:100%;min-width:0;resize:none}
+  input::placeholder,textarea::placeholder{color:#ad9b8e}
+  input:focus,textarea:focus{outline:0;border-color:var(--moca)}
+  .form .btn{width:100%} .form .btn[aria-disabled="true"]{opacity:.4;pointer-events:none}
+  .aclara{font-size:12.5px;color:var(--tinta-2);margin-top:8px;text-align:center}
+  .ej-nota{margin-top:16px;font-size:13.5px;color:var(--tinta-2);background:#fff;border:1px dashed var(--arena);border-radius:14px;padding:12px 14px}
+  .paq{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+  .pq{background:#fff;border:1px solid var(--linea);border-radius:24px;padding:26px 24px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:12px;position:relative}
+  .pq.dest{border:2px solid var(--moca)}
+  .pq .badge{position:absolute;top:-13px;left:24px;background:var(--moca);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;border-radius:999px;padding:5px 12px}
+  .pq h3{font-size:30px;font-weight:600;color:var(--cafe)}
+  .pq .precio{font:600 38px/1 "Cormorant Garamond",serif;color:var(--cafe)}
+  .pq .precio small{display:block;font:500 12px Inter,sans-serif;color:var(--tinta-2);margin-top:6px}
+  .pq ul{list-style:none;display:grid;gap:8px;font-size:15px;color:var(--tinta-2)}
+  .pq li{display:flex;gap:9px} .pq li svg{color:var(--moca);width:18px;height:18px;margin-top:3px}
+  .pq .btn{margin-top:auto}
+  .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+  .paso{display:flex;gap:14px;align-items:flex-start}
+  .paso .n{width:40px;height:40px;flex:none;border-radius:50%;background:var(--cafe);color:#fff;display:grid;place-items:center;font:600 20px "Cormorant Garamond",serif}
+  .paso b{display:block;font:600 21px/1.2 "Cormorant Garamond",serif;color:var(--cafe)} .paso span{color:var(--tinta-2);font-size:15px}
+  .cta{background:radial-gradient(120% 120% at 90% 0,#3a3426 0,var(--cafe) 62%);color:#fff;border-radius:28px;padding:54px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+  .cta h2{font-size:clamp(38px,5vw,60px);line-height:1;font-weight:600}
+  .cta h2 .script{display:block;color:#e2c27a;font-size:.9em;margin-top:6px}
+  .cta p{color:#eadccb;font-size:18px;margin-top:12px}
+  .contacto{border-left:1px solid #4b4433;padding-left:30px;display:grid;gap:12px}
+  .contacto b{font:600 28px "Cormorant Garamond",serif;letter-spacing:.06em}
+  .contacto a,.contacto span{display:inline-flex;gap:10px;align-items:center;text-decoration:none;color:#f3e7da;font-size:16px}
+  .contacto svg{color:#e2c27a}
+  footer{padding:40px 0 110px;color:var(--tinta-2);font-size:14px}
+  .pie{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;border-top:1px solid var(--linea);padding-top:26px}
+  .pie .logo{font-size:20px} .pie .logo img{width:34px;height:34px}
+  .pie a{text-decoration:none;font-weight:600;color:var(--cafe)}
+  .flota{position:fixed;right:20px;bottom:20px;z-index:30;box-shadow:0 10px 26px -8px rgba(31,168,85,.6)}
+  @media (max-width:980px){
+    nav.menu{display:none} .barra .btn{margin-left:auto}
+    .ej-grid,.cta,.pide{grid-template-columns:1fr} .disenos,.paq{grid-template-columns:1fr 1fr} .inc{grid-template-columns:repeat(3,1fr)} .pasos{grid-template-columns:1fr}
+    .contacto{border-left:0;padding-left:0;border-top:1px solid #4b4433;padding-top:22px}
+  }
+  @media (max-width:620px){
+    .cont{padding:0 16px} .barra{height:62px;gap:12px} .logo{font-size:21px} .logo img{width:38px;height:38px} .logo small{display:none}
+    .barra .btn span{display:none}
+    .hero .foto{background-position:62% center}
+    .hero .foto:after{background:linear-gradient(0deg,rgba(251,248,241,.98) 0,rgba(251,248,241,.92) 58%,rgba(251,248,241,.4) 100%)}
+    .h-cont{padding-top:150px;padding-bottom:52px} .hero p.sub{font-size:16px} .acciones .btn{flex:1 1 100%}
+    section{padding:56px 0} .disenos,.paq{grid-template-columns:1fr} .inc{grid-template-columns:1fr 1fr} .inc .it:last-child{grid-column:1/-1}
+    .promo b{font-size:21px}
+    .inv .nom{font-size:46px} .cuenta b{font-size:26px}
+    .cta{padding:40px 22px} .flota span{display:none} .flota{padding:15px}
+    .form{padding:18px} .opc.tres{grid-template-columns:1fr 1fr}
+  }
+
+  .multi button[aria-pressed="true"]:before{content:"✓ "}
+  .vista{background:#fff;border:1px solid var(--linea);border-radius:22px;box-shadow:var(--sombra);overflow:hidden}
+  .vista .vimg{aspect-ratio:4/3;background:center/cover no-repeat}
+  .vista .vtxt{padding:18px 20px}
+  .etiq{display:inline-grid;place-items:center;text-align:center;min-width:150px;min-height:150px;border-radius:50%;background:var(--beige);border:2px dashed var(--moca);padding:18px;margin:6px auto 0}
+  .etiq b{font:400 30px/1.1 "Pinyon Script",cursive;color:var(--cafe)}
+  .etiq small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--tinta-2)}
+  .hero.split{background:var(--crema)} .hero.split .h-cont{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+  .hero.split img.hfoto{width:100%;max-width:440px;justify-self:end;border-radius:24px;box-shadow:var(--sombra)}
+  .prods{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .prods .d .img{aspect-ratio:1/1}
+  .total{display:flex;justify-content:space-between;align-items:center;margin:4px 0 14px;font-weight:700;color:var(--cafe)}
+  @media (max-width:980px){.hero.split .h-cont{grid-template-columns:1fr}.hero.split img.hfoto{justify-self:start}.prods{grid-template-columns:1fr 1fr}}
+  @media (max-width:620px){.hero.split .h-cont{padding-top:40px}}
+h1,h2,h3,.logo{font-family:"DM Serif Display",Georgia,serif;font-weight:400!important}
+  .script{font-family:"DM Serif Display",Georgia,serif;font-style:normal}
+  .hero h1 .script,.titulo h2 .script{color:var(--moca)} .hero h1{color:var(--moca)} .hero h1 .script{display:inline;font-size:1em}
+  .logo{letter-spacing:.22em;font-size:24px} .logo img{display:block}
+  .cta{background:radial-gradient(120% 120% at 90% 0,#34316f 0,var(--cafe) 62%)} .contacto{border-color:#4b4890} .cta h2 .script{color:#e6c77f}
+  .etiq{border-radius:6px;min-height:170px;min-width:220px;background:#fff;border:1.5px solid var(--cafe)} .etiq b{font:italic 400 26px/1.2 "DM Serif Display",serif;color:var(--cafe)}
+  .inv .nom,.inc b,.paso b,.contacto b,.pq h3,.d h3,.cant output{font-family:"DM Serif Display",Georgia,serif!important;font-weight:400!important}
+
+  .logo{letter-spacing:.01em;font-size:23px}
+  .hero h1{color:var(--cafe)} .hero h1 .script{display:block!important;color:var(--moca)}
+  .hero.split{background:radial-gradient(90% 80% at 80% 40%,#fff9ec 0,var(--crema) 70%)}
+  .hero.split img.hfoto{border-radius:0;box-shadow:none;max-width:500px}
+  .prods.tres{grid-template-columns:repeat(3,1fr)}
+  .prods .d .img{aspect-ratio:4/3;background-color:var(--crema);background-size:contain;background-position:center}
+  .d .precio-p{font:400 22px/1 "DM Serif Display",Georgia,serif;color:var(--moca-h)}
+  .d ul{list-style:none;display:grid;gap:5px;font-size:15px;color:var(--tinta-2)} .d li{display:flex;gap:8px} .d li svg{width:16px;height:16px;color:var(--moca);margin-top:4px}
+  .kids{margin-top:20px;display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:center;background:#fff;border:1px solid var(--linea);border-radius:22px;padding:20px;box-shadow:var(--sombra)}
+  .kids img{width:100%;border-radius:14px} .kids h3{font-size:28px;color:var(--cafe)} .kids ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;color:var(--tinta-2);margin:8px 0} .kids .req{font-size:14px;font-weight:600;color:var(--moca-h)}
+  .opc.tres{grid-template-columns:repeat(3,1fr)!important}
+  .vista .vimg{background-size:contain;background-color:var(--crema)}
+  .total small{font-weight:500;color:var(--tinta-2)}
+  .inc.cuatro{grid-template-columns:repeat(3,1fr)}
+  .inc.cuatro .it:last-child{grid-column:auto}
+  @media (max-width:980px){.prods.tres{grid-template-columns:1fr 1fr}.kids{grid-template-columns:1fr}}
+  @media (max-width:620px){.prods.tres{grid-template-columns:1fr}.inc.cuatro{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.08c-.24.68-1.42 1.31-1.95 1.36-.5.05-.97.24-3.26-.68-2.76-1.09-4.5-3.92-4.64-4.1-.13-.18-1.11-1.48-1.11-2.82s.7-2 .95-2.27c.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.23.54.77 1.88.84 2.02.07.13.11.29.02.47-.09.18-.13.29-.27.45-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.88.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-cora" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.6A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11Z"/></symbol>
+  <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-regalo" viewBox="0 0 24 24"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1.5-3-5-3.5-5-1.5S10 7 12 7Zm0 0c1.5-3 5-3.5 5-1.5S14 7 12 7Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M12 14h2M16 14h.5M8 17.5h2M12 17.5h2"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16 9.8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></symbol>
+  <symbol id="i-bebe" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/></symbol>
+  <symbol id="i-flor" viewBox="0 0 24 24"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 3 8 3 9 6.5M12 6.5C12 3 16 3 15 6.5M9.5 9C6 9 6 13 9.5 12M14.5 9C18 9 18 13 14.5 12M12 11.5V21M12 17c-2-2-5-2-6-1M12 17c2-2 5-2 6-1"/></symbol>
+  <symbol id="i-camion" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-tarjeta" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h10M7 14h6"/></symbol>
+</svg>
+<div class="aviso-demo">Demostración preparada para Golden sweet por <a href="https://overcloud.us" target="_blank" rel="noopener">Overcloud</a>. Fotos, contenido y precios tomados de su anuncio.</div>
+
+<header>
+  <div class="cont barra">
+    <a class="logo" href="#inicio" aria-label="Golden sweet, inicio"><img src="logo.png" alt=""><span>Golden sweet<small>REGALOS Y PASTELES FINOS</small></span></a>
+    <nav class="menu" aria-label="Secciones"><a href="#cajas">Cajas</a><a href="#incluye">Cómo se manda</a><a href="#arma">Arma tu regalo</a></nav>
+    <a class="btn btn-wa" href="https://wa.me/5215510498321?text=Hola%20Lea%2C%20quiero%20mandar%20un%20regalo%20de%20Januk%C3%A1%20a%20Israel" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero split">
+    <div class="cont h-cont">
+      <div>
+        <div class="lema">Para tus familiares en Israel</div>
+        <h1>Januká <span class="script">en Israel</span></h1>
+        <p class="sub">Manda un detalle delicioso a tus familiares y amigos en Israel. Tú eliges la caja y la pides desde aquí.</p>
+        <div class="acciones">
+          <a class="btn btn-moca" href="#arma">Arma tu regalo <svg class="i"><use href="#i-flecha"/></svg></a>
+          <a class="btn btn-linea" href="#cajas">Ver las cajas</a>
+        </div>
+        <div class="sellos"><span>Envíos a <b>Yerushalaim</b></span><span>Pedido por WhatsApp</span></div>
+      </div>
+      <img class="hfoto" src="hero.jpg" alt="Cajas de Januká de Golden sweet">
+    </div>
+  </div>
+
+  <section id="cajas">
+    <div class="cont">
+      <div class="titulo"><div class="eti">Elige la tuya</div><h2>Las cajas <span class="script">de Januká</span></h2></div>
+      <div class="prods tres"><article class="d"><div class="img" style="background-image:url('take-a-break.jpg')" role="img" aria-label="Take a Break"></div><div class="txt"><h3>Take a Break</h3><div class="precio-p">$360 pesos</div><ul><li><svg class="i"><use href="#i-check"/></svg>Jugo de piña</li><li><svg class="i"><use href="#i-check"/></svg>Chocolate Klik</li><li><svg class="i"><use href="#i-check"/></svg>Gomitas</li><li><svg class="i"><use href="#i-check"/></svg>Sweet marshmallow</li></ul><a href="#arma" data-caja="Take a Break">Elegir esta caja <svg class="i" style="width:16px;height:16px"><use href="#i-flecha"/></svg></a></div></article><article class="d"><div class="img" style="background-image:url('smores-box.jpg')" role="img" aria-label="S'mores Box"></div><div class="txt"><h3>S'mores Box</h3><div class="precio-p">$490 pesos</div><ul><li><svg class="i"><use href="#i-check"/></svg>Shoko S'mores</li><li><svg class="i"><use href="#i-check"/></svg>Chocolate Pesekzman</li><li><svg class="i"><use href="#i-check"/></svg>Gomitas</li><li><svg class="i"><use href="#i-check"/></svg>Gushers</li><li><svg class="i"><use href="#i-check"/></svg>Bombones</li><li><svg class="i"><use href="#i-check"/></svg>Sevivon</li></ul><a href="#arma" data-caja="S'mores Box">Elegir esta caja <svg class="i" style="width:16px;height:16px"><use href="#i-flecha"/></svg></a></div></article><article class="d"><div class="img" style="background-image:url('special-box.jpg')" role="img" aria-label="Special Box"></div><div class="txt"><h3>Special Box</h3><div class="precio-p">$1,000 pesos</div><ul><li><svg class="i"><use href="#i-check"/></svg>Vino blanco 375 ml</li><li><svg class="i"><use href="#i-check"/></svg>Mousse tricolor sabor a chocolate lácteo (14 cm)</li><li><svg class="i"><use href="#i-check"/></svg>Chocolate de caramelo con oreo</li><li><svg class="i"><use href="#i-check"/></svg>Chocolates suizos</li><li><svg class="i"><use href="#i-check"/></svg>Bombones</li><li><svg class="i"><use href="#i-check"/></svg>Seder Hadlakat Nerot Januká</li></ul><a href="#arma" data-caja="Special Box">Elegir esta caja <svg class="i" style="width:16px;height:16px"><use href="#i-flecha"/></svg></a></div></article></div>
+      <div class="kids"><img src="kids.jpg" alt="Bolsita Kids"><div><div class="eti">Agrégale</div><h3>Kids</h3><div class="precio-p" style="font:400 22px/1.2 'DM Serif Display',serif;color:var(--moca-h)">$110 pesos</div><ul><li>Paleta de sevivon</li><li>Reloj de sevivon</li><li>Gomitas de Januká</li><li>Rompecabezas de Januká</li></ul><div class="req">Solo en la compra de una caja<span class="precio-p"> con valor mínimo de $360 pesos</span></div></div></div>
+    </div>
+  </section>
+
+  <section id="incluye" class="incluye-s">
+    <div class="cont">
+      <div class="titulo"><div class="eti">Cómo se manda</div><h2>Tú lo pides, <span class="script">ellos lo reciben en Israel</span></h2></div>
+      <div class="inc cuatro">
+        <div class="it"><div class="ic"><svg class="i"><use href="#i-regalo"/></svg></div><b>Eliges la caja</b><span>Y si hay niños, le agregas Kids.</span></div>
+        <div class="it"><div class="ic"><svg class="i"><use href="#i-pin"/></svg></div><b>Dices a quién y a dónde</b><span>Nombre, ciudad y dirección en Israel.</span></div>
+        <div class="it"><div class="ic"><svg class="i"><use href="#i-camion"/></svg></div><b>Envíos a Yerushalaim</b><span><span class="precio-p">Desde $80 pesos. </span>Otras ciudades, pregúntale a Lea.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="arma" class="ejemplo-s">
+    <div class="cont">
+      <div class="titulo"><div class="eti">Arma tu regalo</div><h2>Tú eliges, <span class="script">y llega a Israel</span></h2><p>Elige la caja, di a quién va y nos llega por WhatsApp ya escrito.</p></div>
+      <div class="ej-grid">
+        <form class="form" id="pedido" onsubmit="return false">
+          <div class="sub-l">Caja</div>
+          <div class="opc tres" id="b-base">
+            <button type="button" data-v="Take a Break">Take a Break</button>
+            <button type="button" data-v="S'mores Box">S'mores Box</button>
+            <button type="button" data-v="Special Box">Special Box</button>
+          </div>
+          <div class="sub-l">Bolsitas Kids (opcional)</div>
+          <div class="cant"><button type="button" id="k-menos" aria-label="Quitar Kids">−</button><output id="k-n">0</output><button type="button" id="k-mas" aria-label="Agregar Kids">+</button></div>
+          <div class="sub-l">Ciudad</div>
+          <div class="opc" id="b-ciudad">
+            <button type="button" data-v="Yerushalaim">Yerushalaim</button>
+            <button type="button" data-v="otra ciudad">Otra ciudad</button>
+          </div>
+          <div class="campos">
+            <label>Para quién<input id="b-para" placeholder="Nombre de quien lo recibe"></label>
+            <label>Dirección en Israel<input id="b-dir" placeholder="Calle, número y ciudad"></label>
+            <label>Tu nombre<input id="b-nombre" placeholder="Tu nombre" autocomplete="name"></label>
+          </div>
+          <div class="total"><span>Total <small>más envío</small></span><output id="b-total">-</output></div>
+          <a class="btn btn-wa" id="b-enviar" href="#" target="_blank" rel="noopener" aria-disabled="true"><svg class="i"><use href="#i-wa"/></svg> Pedir por WhatsApp</a>
+          <p class="aclara" id="b-aclara"></p>
+        </form>
+        <div>
+          <div class="vista"><div class="vimg" id="b-img" style="background-image:url('hero.jpg')" role="img" aria-label="Vista de la caja"></div></div>
+          <div class="sub-l" style="margin-top:18px">Así nos llega tu pedido</div>
+          <div class="resumen" id="b-resumen"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="cont">
+      <div class="cta">
+        <div><h2>Januká <span class="script">en Israel</span></h2><p>Pídelo por WhatsApp y dinos a quién se lo mandas.</p></div>
+        <div class="contacto">
+          <b>Golden sweet</b>
+          <a href="https://wa.me/5215510498321?text=Hola%20Lea%2C%20quiero%20mandar%20un%20regalo%20de%20Januk%C3%A1%20a%20Israel" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg> Lea, 55 1049 8321</a>
+          <span><svg class="i"><use href="#i-camion"/></svg> Envíos a Yerushalaim</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="cont pie"><span class="logo"><span>Golden sweet</span></span><span>Regalos y pasteles finos para tus familiares en Israel</span><span>Demo por <a href="https://overcloud.us" target="_blank" rel="noopener">Overcloud</a></span></div></footer>
+
+<a class="btn btn-wa flota" href="https://wa.me/5215510498321?text=Hola%20Lea%2C%20quiero%20mandar%20un%20regalo%20de%20Januk%C3%A1%20a%20Israel" target="_blank" rel="noopener" aria-label="Escribir a Golden sweet por WhatsApp"><svg class="i"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+<script>
+  const WA = '5215510498321';
+  const $ = (id) => document.getElementById(id);
+  let caja = '', ciudad = 'Yerushalaim', kids = 0;
+  const CAJAS = { 'Take a Break': [360, 'take-a-break.jpg'], "S'mores Box": [490, 'smores-box.jpg'], 'Special Box': [1000, 'special-box.jpg'] };
+  const KIDS = 110;
+  function pintar() {
+    document.querySelectorAll('#b-base button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === caja));
+    document.querySelectorAll('#b-ciudad button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === ciudad));
+    if (!caja) kids = 0;
+    $('k-n').textContent = kids ? `${kids} Kids` : 'Sin Kids';
+    $('k-menos').disabled = kids === 0; $('k-mas').disabled = !caja || kids >= 20;
+    if (caja) $('b-img').style.backgroundImage = `url("${CAJAS[caja][1]}")`;
+    $('b-total').textContent = caja ? `$${(CAJAS[caja][0] + kids * KIDS).toLocaleString('es-MX')} pesos` : '-';
+    const para = $('b-para').value.trim(), dir = $('b-dir').value.trim(), nom = $('b-nombre').value.trim();
+    const lineas = [
+      'Hola Lea, quiero mandar un regalo de Januká:',
+      `• Caja: ${caja || '-'}`,
+      `• Kids: ${kids || 'no'}`,
+      `• Para: ${para || 'por definir'}`,
+      `• Ciudad: ${ciudad}`,
+      `• Dirección: ${dir || 'por definir'}`,
+      `• Mi nombre: ${nom || '-'}`,
+    ];
+    $('b-resumen').textContent = lineas.join('\n');
+    $('b-enviar').href = `https://wa.me/${WA}?text=${encodeURIComponent(lineas.join('\n'))}`;
+    const listo = caja && para && nom;
+    $('b-enviar').setAttribute('aria-disabled', listo ? 'false' : 'true');
+    $('b-aclara').textContent = listo ? 'Nos llega por WhatsApp ya escrito.' : 'Elige una caja, para quién es y tu nombre.';
+  }
+  $('b-base').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) { caja = b.dataset.v; pintar(); } });
+  $('b-ciudad').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) { ciudad = b.dataset.v; pintar(); } });
+  $('k-mas').addEventListener('click', () => { kids++; pintar(); });
+  $('k-menos').addEventListener('click', () => { kids = Math.max(0, kids - 1); pintar(); });
+  document.querySelectorAll('[data-caja]').forEach((a) => a.addEventListener('click', () => { caja = a.dataset.caja; pintar(); }));
+  ['b-para', 'b-dir', 'b-nombre'].forEach((id) => $(id).addEventListener('input', pintar));
+  pintar();
+</script>
+</body>
+</html>
