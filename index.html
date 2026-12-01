@@ -211,6 +211,7 @@ h1,h2,h3,.logo{font-family:"DM Serif Display",Georgia,serif;font-weight:400!impo
   @media (max-width:980px){.prods.tres{grid-template-columns:1fr 1fr}.kids{grid-template-columns:1fr}}
   @media (max-width:620px){.prods.tres{grid-template-columns:1fr}.inc.cuatro{grid-template-columns:1fr}}
 </style>
+<style>#m-filas select{font:15px Inter,sans-serif;padding:11px 12px;border-radius:11px;border:1.5px solid var(--linea);background:var(--crema);color:var(--tinta);width:100%;min-width:0}#m-filas .campos{padding-bottom:10px;border-bottom:1px dashed var(--linea)}@media (max-width:640px){#m-filas .campos{grid-template-columns:1fr!important}}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -311,6 +312,20 @@ h1,h2,h3,.logo{font-family:"DM Serif Display",Georgia,serif;font-weight:400!impo
     </div>
   </section>
 
+  <section id="varios" class="incluye-s">
+    <div class="cont">
+      <div class="titulo"><div class="eti">Nuevo</div><h2>Varios regalos, <span class="script">un solo pedido</span></h2><p>Si mandas a varios familiares, agrégalos aquí y a Lea le llega todo junto por WhatsApp.</p></div>
+      <form class="form" id="multi" onsubmit="return false" style="max-width:760px;margin:0 auto">
+        <div id="m-filas"></div>
+        <button type="button" class="btn" id="m-mas" style="margin:6px 0 14px">+ Agregar otro familiar</button>
+        <label class="campos" style="display:block">Tu nombre<input id="m-nombre" placeholder="Tu nombre" autocomplete="name"></label>
+        <div class="total"><span>Total <small>más envíos</small></span><output id="m-total">-</output></div>
+        <a class="btn btn-wa" id="m-enviar" href="#" target="_blank" rel="noopener" aria-disabled="true"><svg class="i"><use href="#i-wa"/></svg> Pedir todos por WhatsApp</a>
+        <p class="aclara" id="m-aclara"></p>
+      </form>
+    </div>
+  </section>
+
   <section style="padding-top:0">
     <div class="cont">
       <div class="cta">
@@ -365,6 +380,35 @@ h1,h2,h3,.logo{font-family:"DM Serif Display",Georgia,serif;font-weight:400!impo
   document.querySelectorAll('[data-caja]').forEach((a) => a.addEventListener('click', () => { caja = a.dataset.caja; pintar(); }));
   ['b-para', 'b-dir', 'b-nombre'].forEach((id) => $(id).addEventListener('input', pintar));
   pintar();
+
+  (function(){
+    const filas = [];
+    const opciones = Object.keys(CAJAS).map((c) => `<option>${c}</option>`).join('');
+    function fila(i){ return `<div class="campos" style="display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;margin-bottom:8px">
+      <label>Para<input data-i="${i}" data-k="para" placeholder="Nombre" value="${filas[i].para}"></label>
+      <label>Caja<select data-i="${i}" data-k="caja">${opciones}</select></label>
+      <label>Dirección en Israel<input data-i="${i}" data-k="dir" placeholder="Calle, número y ciudad" value="${filas[i].dir}"></label></div>`; }
+    function dibujar(){ $('m-filas').innerHTML = filas.map((_, i) => fila(i)).join('');
+      $('m-filas').querySelectorAll('select').forEach((sel) => { sel.value = filas[sel.dataset.i].caja; }); calcular(); }
+    function calcular(){
+      const ok = filas.filter((f) => f.para.trim());
+      const total = ok.reduce((t, f) => t + CAJAS[f.caja][0], 0);
+      $('m-total').textContent = ok.length ? `$${total.toLocaleString('es-MX')} pesos (${ok.length} ${ok.length === 1 ? 'regalo' : 'regalos'})` : '-';
+      const nom = $('m-nombre').value.trim();
+      const lineas = ['Hola Lea, quiero mandar varios regalos de Januká:'];
+      ok.forEach((f, n) => lineas.push(`${n + 1}. ${f.caja} para ${f.para.trim()}, ${f.dir.trim() || 'dirección por definir'}`));
+      lineas.push(`Mi nombre: ${nom || '-'}`);
+      $('m-enviar').href = `https://wa.me/${WA}?text=${encodeURIComponent(lineas.join('\n'))}`;
+      const listo = ok.length > 0 && nom;
+      $('m-enviar').setAttribute('aria-disabled', listo ? 'false' : 'true');
+      $('m-aclara').textContent = listo ? 'Nos llega por WhatsApp ya escrito.' : 'Agrega al menos un familiar y tu nombre.';
+    }
+    $('m-filas').addEventListener('input', (ev) => { const e = ev.target; if (e.dataset.k) { filas[e.dataset.i][e.dataset.k] = e.value; calcular(); } });
+    $('m-mas').addEventListener('click', () => { if (filas.length < 10) { filas.push({ para: '', caja: 'Take a Break', dir: '' }); dibujar(); } });
+    $('m-nombre').addEventListener('input', calcular);
+    filas.push({ para: '', caja: 'Take a Break', dir: '' }, { para: '', caja: "S'mores Box", dir: '' });
+    dibujar();
+  })();
 </script>
 </body>
 </html>
